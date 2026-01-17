@@ -1,0 +1,106 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #112c44;
+  background-image: 
+    radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 40% 20%, rgba(100, 150, 200, 0.12) 0%, transparent 40%),
+    radial-gradient(ellipse at 60% 100%, rgba(50, 100, 150, 0.1) 0%, transparent 60%),
+    repeating-linear-gradient(45deg, transparent, transparent 100px, rgba(255, 255, 255, 0.01) 100px, rgba(255, 255, 255, 0.01) 200px);
+	color: #fff; 
+  font-family: 'Roboto Condensed', sans-serif;
+}
+
+header {
+  height: 220px;
+  overflow: hidden;
+  width: max-content;
+  margin: 0 auto 0 auto;
+}
+
+header img {
+  height: 200px;
+  display: block;
+  margin: 10px auto 0 auto;
+}
+
+h1 {
+  display: inline-block;
+  font-weight: normal;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  position: relative;
+  top: -0.6em;
+  font-size: 2.4em;
+  padding: 0 0 0 0.5em;
+  margin: 0;}
+
+h2 {
+  color: #b5b6c1;
+  font-weight: normal;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin: 0 0 0.7em 0;
+  padding: 0;
+}
+
+section {
+  padding: 1em;
+  width: max-content;
+  margin: 0 auto 0 auto;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+td, th {
+  padding: 0.3em 2em 0.3em 0;
+}
+
+th:last-child {
+  padding: 0;
+}
+
+tr:nth-child(2) td {
+  padding-top: 0.6em;
+}
+
+th {
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  border-bottom: 1px solid #6f7381;
+  font-weight: normal;
+  color: #b5b6c1;
+}
+
+p {
+  margin-bottom: 1.6em;
+}
+
+.important {
+  color: #ffffff;
+}
+
+td.overdrawn {
+  color: #fca905;
+}
+
+footer {
+  text-align: center;
+  margin-top: 2em;
+  padding: 1em 0;
+  color: #b5b6c1;
+  font-size: 0.9em;
+  letter-spacing: 0.05em;
+}
+
+footer p {
+  margin: 0.3em 0;
+}
